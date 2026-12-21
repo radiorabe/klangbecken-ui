@@ -12,7 +12,7 @@
     "axios": "1.7.7",
     "core-js": "3.38.1",
     "flexsearch": "0.7.43",
-    "papaparse": "5.4.1",
+    "papaparse": "5.7.1",
     "roboto-fontface": "*",
     "vue": "2.7.14",
     "vue-router": "3.6.5",
